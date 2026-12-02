@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07583e">
+<meta name="description" content="শেখেরহাট প্রবাসী কমিউনিটি — এক গ্রাম, এক পরিবার, বিশ্বজুড়ে এক বন্ধন।">
+<title>শেখেরহাট প্রবাসী কমিউনিটি | Shekherhat Expat Community</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--green:#07583e;--green2:#087b4d;--lime:#e8f5eb;--gold:#e5b84d;--ink:#16352b;--muted:#60766c;--paper:#f6faf7;--white:#fff;--line:#dce9e0;--shadow:0 12px 35px #0b493015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.top{background:#043f2d;color:#eaf7ed;padding:7px 5%;font-size:.88rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top span{display:flex;gap:8px;align-items:center}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.head{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.mark{width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#eaf7e9,#fff);border:1px solid #cfe5d3;display:grid;place-items:center;font-size:27px}.brand b{display:block;color:var(--green);font-size:1.08rem}.brand small{color:var(--muted)}nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:.9rem;padding:8px 10px;border-radius:9px;color:#315b49}nav a:hover,nav a.active{background:#e8f5eb;color:var(--green)}
+.wrap{max-width:1180px;margin:auto;padding:24px 22px}.hero{background:linear-gradient(115deg,#064c36,#0c7950);color:#fff;border-radius:24px;padding:clamp(25px,5vw,58px);display:grid;grid-template-columns:1.45fr .8fr;gap:22px;align-items:center;overflow:hidden;position:relative;box-shadow:var(--shadow)}.hero:after{content:"🌍";position:absolute;right:4%;bottom:-45px;font-size:clamp(120px,22vw,260px);opacity:.12}.eyebrow{color:#c6ebd0;font-weight:700;letter-spacing:.04em}.hero h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.2;margin:10px 0}.hero p{color:#e1f2e7;max-width:650px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:11px 17px;font-weight:700;cursor:pointer;background:#e7f5e9;color:#07583e}.btn.primary{background:#e5b84d;color:#183b2c}.btn.outline{border:1px solid #b8dfc7;background:transparent;color:#fff}.hero-card{z-index:1;background:#ffffff13;border:1px solid #ffffff36;border-radius:18px;padding:20px;backdrop-filter:blur(4px)}.hero-card strong{font-size:1.2rem}.hero-card ul{padding-left:20px;color:#e7f5e9}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:34px 0 15px}.section-title h2{margin:0;color:var(--green);font-size:1.55rem}.section-title p{margin:3px 0 0;color:var(--muted);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile,.panel,.service{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.tile{padding:18px;min-height:120px;transition:.18s}.tile:hover{transform:translateY(-3px);border-color:#9ac8a7}.tile .ico{font-size:1.7rem}.tile b{display:block;margin-top:7px;color:var(--green)}.tile small{color:var(--muted)}
+.columns{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel{padding:20px}.panel h3{margin:0 0 12px;color:var(--green)}.news{padding:11px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.news:first-of-type{border-top:0}.news small{color:var(--muted);white-space:nowrap}.notice{background:#fff8e6;border:1px solid #f1dfaa;border-radius:13px;padding:14px;color:#6b5420;font-size:.92rem}
+footer{margin-top:42px;background:#043f2d;color:#e5f3e9;padding:26px 22px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.muted{color:var(--muted)}
+.modal{position:fixed;inset:0;background:#092b20aa;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal.open{display:flex}.dialog{background:#fff;border-radius:20px;padding:24px;max-width:560px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 20px 70px #0003}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.dialog h2{color:var(--green);margin:0}.close{border:0;background:#edf5ef;border-radius:10px;padding:7px 11px;cursor:pointer}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:.9rem}.field input,.field select,.field textarea{width:100%;border:1px solid #cbded0;border-radius:10px;padding:10px;background:#fff}.field.full{grid-column:1/-1}.formnote{font-size:.83rem;color:var(--muted)}.success{display:none;background:#e8f6ec;color:#145c38;border-radius:10px;padding:12px;margin-top:12px}.success.show{display:block}
+.lang{border:1px solid #b9d6c3;background:#fff;color:var(--green);padding:7px 10px;border-radius:10px;cursor:pointer;font-weight:700}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.hero-card{max-width:520px}.columns{grid-template-columns:1fr}nav{justify-content:flex-start}.head{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{padding:17px 14px}.top{padding:7px 14px}.grid{gap:9px}.tile{padding:13px;min-height:108px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.brand b{font-size:.95rem}.brand small{font-size:.75rem}}
+</style>
+</head>
+<body>
+<div class="top"><span>📍 <span data-bn="এক গ্রাম, এক পরিবার, বিশ্বজুড়ে এক বন্ধন।" data-en="One village, one family, one bond worldwide.">এক গ্রাম, এক পরিবার, বিশ্বজুড়ে এক বন্ধন।</span></span><span>সবার জন্য • কমিউনিটি • সহযোগিতা</span></div>
+<header><div class="head">
+<a class="brand" href="#home"><span class="mark">🌍🏡</span><span><b>শেখেরহাট প্রবাসী কমিউনিটি</b><small>Shekherhat Expat Community</small></span></a>
+<nav aria-label="Main navigation"><a class="active" href="#home" data-bn="হোম" data-en="Home">হোম</a><a href="#services" data-bn="সেবাসমূহ" data-en="Services">সেবাসমূহ</a><a href="#news" data-bn="সংবাদ" data-en="News">সংবাদ</a><a href="#about" data-bn="আমাদের সম্পর্কে" data-en="About">আমাদের সম্পর্কে</a><button class="lang" id="langBtn" type="button">English</button></nav>
+</div></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div><div class="eyebrow" data-bn="শেখেরহাটের সবার মিলনস্থল" data-en="A meeting place for everyone connected to Shekherhat">শেখেরহাটের সবার মিলনস্থল</div>
+<h1 data-bn="এক গ্রাম, এক পরিবার—বিশ্বজুড়ে এক বন্ধন।" data-en="One village, one family — one bond worldwide.">এক গ্রাম, এক পরিবার—বিশ্বজুড়ে এক বন্ধন।</h1>
+<p data-bn="প্রবাসী ও গ্রামের মানুষের যোগাযোগ, সহযোগিতা, তথ্য এবং উন্নয়নের জন্য একটি সম্মিলিত ডিজিটাল প্ল্যাটফর্ম।" data-en="A shared digital platform for connection, support, information and progress among expatriates and village residents.">প্রবাসী ও গ্রামের মানুষের যোগাযোগ, সহযোগিতা, তথ্য এবং উন্নয়নের জন্য একটি সম্মিলিত ডিজিটাল প্ল্যাটফর্ম।</p>
+<div class="actions"><button class="btn primary" data-open="register" data-bn="সদস্য নিবন্ধন করুন →" data-en="Join the community →">সদস্য নিবন্ধন করুন →</button><a class="btn outline" href="#services" data-bn="সেবাসমূহ দেখুন" data-en="Explore services">সেবাসমূহ দেখুন</a></div></div>
+<aside class="hero-card"><strong data-bn="আমাদের লক্ষ্য" data-en="Our mission">আমাদের লক্ষ্য</strong><p data-bn="বিশ্বের যেখানেই থাকি, শেখেরহাটের মানুষের পাশে থাকা এবং গ্রামের কল্যাণে একসঙ্গে কাজ করা।" data-en="Wherever we live, stay connected and work together for the wellbeing of Shekherhat.">বিশ্বের যেখানেই থাকি, শেখেরহাটের মানুষের পাশে থাকা এবং গ্রামের কল্যাণে একসঙ্গে কাজ করা।</p><ul><li data-bn="বিশ্বাস ও স্বচ্ছতা" data-en="Trust and transparency">বিশ্বাস ও স্বচ্ছতা</li><li data-bn="সবার অংশগ্রহণ" data-en="Participation for all">সবার অংশগ্রহণ</li><li data-bn="মানবিক সহযোগিতা" data-en="Community support">মানবিক সহযোগিতা</li></ul></aside>
+</section>
+<div class="section-title" id="services"><div><h2 data-bn="কমিউনিটির সেবাসমূহ" data-en="Community services">কমিউনিটির সেবাসমূহ</h2><p data-bn="এক জায়গায় প্রয়োজনীয় তথ্য ও সহযোগিতা" data-en="Useful information and support in one place">এক জায়গায় প্রয়োজনীয় তথ্য ও সহযোগিতা</p></div></div>
+<section class="grid">
+<a class="tile" href="#members"><span class="ico">👥</span><b data-bn="সদস্য ও প্রোফাইল" data-en="Members & profiles">সদস্য ও প্রোফাইল</b><small data-bn="সদস্য পরিচিতি ও নিবন্ধন" data-en="Member directory and registration">সদস্য পরিচিতি ও নিবন্ধন</small></a>
+<a class="tile" href="#jobs"><span class="ico">💼</span><b data-bn="চাকরির সুযোগ" data-en="Job opportunities">চাকরির সুযোগ</b><small data-bn="যাচাইকৃত চাকরির তথ্য" data-en="Verified job information">যাচাইকৃত চাকরির তথ্য</small></a>
+<a class="tile" href="#help"><span class="ico">🤝</span><b data-bn="মানবিক সহযোগিতা" data-en="Community support">মানবিক সহযোগিতা</b><small data-bn="সহায়তা ও কল্যাণ উদ্যোগ" data-en="Welfare and support initiatives">সহায়তা ও কল্যাণ উদ্যোগ</small></a>
+<a class="tile" href="#news"><span class="ico">📰</span><b data-bn="গ্রামের সংবাদ" data-en="Village news">গ্রামের সংবাদ</b><small data-bn="শেখেরহাটের খবর ও ঘোষণা" data-en="Shekherhat news and notices">শেখেরহাটের খবর ও ঘোষণা</small></a>
+<a class="tile" href="#countries"><span class="ico">🌐</span><b data-bn="দেশভিত্তিক যোগাযোগ" data-en="Country communities">দেশভিত্তিক যোগাযোগ</b><small data-bn="বিশ্বজুড়ে সদস্যদের সংযোগ" data-en="Connect across countries">বিশ্বজুড়ে সদস্যদের সংযোগ</small></a>
+<a class="tile" href="#donations"><span class="ico">💚</span><b data-bn="অনুদানের হিসাব" data-en="Donation reports">অনুদানের হিসাব</b><small data-bn="স্বচ্ছ আয়-ব্যয়ের প্রতিবেদন" data-en="Transparent financial reports">স্বচ্ছ আয়-ব্যয়ের প্রতিবেদন</small></a>
+<a class="tile" href="#blood"><span class="ico">🩸</span><b data-bn="রক্তদাতা তালিকা" data-en="Blood donor list">রক্তদাতা তালিকা</b><small data-bn="স্বেচ্ছাসেবী রক্তদাতা" data-en="Volunteer blood donors">স্বেচ্ছাসেবী রক্তদাতা</small></a>
+<a class="tile" href="#business"><span class="ico">🏪</span><b data-bn="ব্যবসা ও উদ্যোক্তা" data-en="Business directory">ব্যবসা ও উদ্যোক্তা</b><small data-bn="স্থানীয় ও প্রবাসী উদ্যোগ" data-en="Local and expatriate ventures">স্থানীয় ও প্রবাসী উদ্যোগ</small></a>
+<a class="tile" href="#education"><span class="ico">🎓</span><b data-bn="শিক্ষা ও বৃত্তি" data-en="Education & scholarships">শিক্ষা ও বৃত্তি</b><small data-bn="শিক্ষা সহায়তা ও সুযোগ" data-en="Learning support and opportunities">শিক্ষা সহায়তা ও সুযোগ</small></a>
+<a class="tile" href="#events"><span class="ico">📅</span><b data-bn="ইভেন্ট ও নোটিশ" data-en="Events & notices">ইভেন্ট ও নোটিশ</b><small data-bn="অনুষ্ঠান ও গুরুত্বপূর্ণ তারিখ" data-en="Events and important dates">অনুষ্ঠান ও গুরুত্বপূর্ণ তারিখ</small></a>
+<a class="tile" href="#help"><span class="ico">🆘</span><b data-bn="জরুরি সহায়তা" data-en="Emergency support">জরুরি সহায়তা</b><small data-bn="জরুরি যোগাযোগের নির্দেশনা" data-en="Emergency contact guidance">জরুরি যোগাযোগের নির্দেশনা</small></a>
+<a class="tile" href="#about"><span class="ico">🏡</span><b data-bn="আমাদের পরিচিতি" data-en="About us">আমাদের পরিচিতি</b><small data-bn="কমিউনিটির উদ্দেশ্য ও নীতিমালা" data-en="Mission and community rules">কমিউনিটির উদ্দেশ্য ও নীতিমালা</small></a>
+</section>
+<div class="section-title" id="news"><div><h2 data-bn="সাম্প্রতিক সংবাদ ও ঘোষণা" data-en="Latest news and announcements">সাম্প্রতিক সংবাদ ও ঘোষণা</h2><p data-bn="অ্যাডমিন অনুমোদিত আপডেট এখানে প্রকাশিত হবে" data-en="Admin-approved updates will appear here">অ্যাডমিন অনুমোদিত আপডেট এখানে প্রকাশিত হবে</p></div></div>
+<section class="columns">
+<div class="panel"><h3 data-bn="কমিউনিটি আপডেট" data-en="Community updates">কমিউনিটি আপডেট</h3>
+<div class="news"><span data-bn="সদস্য নিবন্ধন কার্যক্রম শিগগিরই শুরু হবে" data-en="Member registration will open soon">সদস্য নিবন্ধন কার্যক্রম শিগগিরই শুরু হবে</span><small>পরিকল্পনা</small></div>
+<div class="news"><span data-bn="গ্রামের সংবাদ ও নোটিশ বিভাগ প্রস্তুত হচ্ছে" data-en="Village news and notices section is being prepared">গ্রামের সংবাদ ও নোটিশ বিভাগ প্রস্তুত হচ্ছে</span><small>আপডেট</small></div>
+<div class="news"><span data-bn="স্বচ্ছ মানবিক সহায়তা নীতিমালা প্রণয়ন করা হবে" data-en="A transparent community support policy will be established">স্বচ্ছ মানবিক সহায়তা নীতিমালা প্রণয়ন করা হবে</span><small>পরিকল্পনা</small></div>
+</div>
+<div class="panel" id="about"><h3 data-bn="কমিউনিটির অঙ্গীকার" data-en="Our commitment">কমিউনিটির অঙ্গীকার</h3><p data-bn="এই প্ল্যাটফর্ম শেখেরহাটের সঙ্গে সম্পর্কিত প্রবাসী ও গ্রামের সকল মানুষের জন্য। সদস্যদের সম্মতি, নিরাপত্তা, সমতা ও স্বচ্ছতাকে সর্বোচ্চ গুরুত্ব দেওয়া হবে।" data-en="This platform is for expatriates and residents connected to Shekherhat. Consent, security, inclusion and transparency come first.">এই প্ল্যাটফর্ম শেখেরহাটের সঙ্গে সম্পর্কিত প্রবাসী ও গ্রামের সকল মানুষের জন্য। সদস্যদের সম্মতি, নিরাপত্তা, সমতা ও স্বচ্ছতাকে সর্বোচ্চ গুরুত্ব দেওয়া হবে।</p><div class="notice" data-bn="নোট: এটি প্রাথমিক ডেমো। এখনো প্রকৃত সদস্যের তথ্য, অনুদান বা চাকরির আবেদন সংরক্ষণ করে না।" data-en="Note: This is an initial demo. It does not yet store real member data, donations or job applications.">নোট: এটি প্রাথমিক ডেমো। এখনো প্রকৃত সদস্যের তথ্য, অনুদান বা চাকরির আবেদন সংরক্ষণ করে না।</div></div>
+</section>
+<div class="section-title"><div><h2 data-bn="পরবর্তী উন্নয়ন" data-en="Next development steps">পরবর্তী উন্নয়ন</h2><p data-bn="ব্যাকএন্ড যুক্ত হলে নিচের সেবাগুলো চালু হবে" data-en="These features will go live after backend integration">ব্যাকএন্ড যুক্ত হলে নিচের সেবাগুলো চালু হবে</p></div></div>
+<section class="grid">
+<div class="tile" id="members"><span class="ico">🔐</span><b data-bn="নিরাপদ সদস্য লগইন" data-en="Secure member login">নিরাপদ সদস্য লগইন</b><small data-bn="ইমেইল/ফোন যাচাই ও অনুমোদন" data-en="Email/phone verification and approval">ইমেইল/ফোন যাচাই ও অনুমোদন</small></div>
+<div class="tile" id="jobs"><span class="ico">📋</span><b data-bn="চাকরি পোস্টিং" data-en="Job posting">চাকরি পোস্টিং</b><small data-bn="অ্যাডমিন যাচাইসহ" data-en="With admin review">অ্যাডমিন যাচাইসহ</small></div>
+<div class="tile" id="donations"><span class="ico">📊</span><b data-bn="আয়-ব্যয়ের ড্যাশবোর্ড" data-en="Finance dashboard">আয়-ব্যয়ের ড্যাশবোর্ড</b><small data-bn="রসিদ ও প্রতিবেদন" data-en="Receipts and reports">রসিদ ও প্রতিবেদন</small></div>
+<div class="tile" id="countries"><span class="ico">🗺️</span><b data-bn="দেশভিত্তিক সদস্য খোঁজা" data-en="Find members by country">দেশভিত্তিক সদস্য খোঁজা</b><small data-bn="গোপনীয়তা নিয়ন্ত্রণসহ" data-en="With privacy controls">গোপনীয়তা নিয়ন্ত্রণসহ</small></div>
+</section>
+</main>
+<footer><div class="foot"><div><b>শেখেরহাট প্রবাসী কমিউনিটি</b><br><small>Shekherhat Expat Community</small></div><div data-bn="এক গ্রাম, এক পরিবার, বিশ্বজুড়ে এক বন্ধন।" data-en="One village, one family, one bond worldwide.">এক গ্রাম, এক পরিবার, বিশ্বজুড়ে এক বন্ধন।</div><small>© <span id="year"></span> Shekherhat Community • Prototype v1</small></div></footer>
+<div class="modal" id="register" role="dialog" aria-modal="true" aria-labelledby="formTitle"><div class="dialog"><div class="dialog-head"><h2 id="formTitle">সদস্য নিবন্ধনের আগ্রহ</h2><button class="close" type="button" data-close aria-label="Close">✕</button></div><p class="formnote">এটি শুধু ফর্মের ডেমো। এখনো তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হবে না।</p>
+<form id="memberForm"><div class="formgrid">
+<div class="field"><label for="name">পূর্ণ নাম *</label><input id="name" name="name" required maxlength="100" placeholder="আপনার নাম"></div>
+<div class="field"><label for="relation">আপনার পরিচয় *</label><select id="relation" required><option value="">নির্বাচন করুন</option><option>প্রবাসী</option><option>গ্রামের বাসিন্দা</option><option>শেখেরহাটের সঙ্গে সম্পর্কিত</option></select></div>
+<div class="field"><label for="country">দেশ</label><input id="country" name="country" maxlength="80" placeholder="যেমন: Cyprus"></div>
+<div class="field"><label for="city">শহর</label><input id="city" name="city" maxlength="80" placeholder="শহরের নাম"></div>
+<div class="field full"><label for="email">ইমেইল (ঐচ্ছিক)</label><input id="email" type="email" name="email" maxlength="120" placeholder="name@example.com"></div>
+<div class="field full"><label><input type="checkbox" required style="width:auto"> আমি বুঝেছি এটি ডেমো ফর্ম এবং তথ্য জমা হচ্ছে না।</label></div>
+</div><button class="btn primary" type="submit">ডেমো যাচাই করুন</button><div class="success" id="successMsg" role="status">ধন্যবাদ! ফর্মটি শুধু ডেমো হিসেবে যাচাই হয়েছে। প্রকৃত নিবন্ধন চালুর আগে নিরাপদ সার্ভার যুক্ত করতে হবে।</div></form></div></div>
+<script>
+const modal=document.getElementById('register');
+document.querySelectorAll('[data-open="register"]').forEach(b=>b.addEventListener('click',()=>modal.classList.add('open')));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>modal.classList.remove('open')));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.getElementById('memberForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('successMsg').classList.add('show')});
+document.getElementById('year').textContent=new Date().getFullYear();
+let lang='bn';document.getElementById('langBtn').addEventListener('click',()=>{lang=lang==='bn'?'en':'bn';document.documentElement.lang=lang;document.querySelectorAll('[data-bn][data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('langBtn').textContent=lang==='bn'?'English':'বাংলা';document.getElementById('formTitle').textContent=lang==='bn'?'সদস্য নিবন্ধনের আগ্রহ':'Community membership interest';});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
