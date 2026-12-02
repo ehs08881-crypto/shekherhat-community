@@ -1,0 +1,10 @@
+{
+  "name": "Shekherhat Expat Community",
+  "short_name": "Shekherhat",
+  "description": "One village, one family, one bond worldwide.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6faf7",
+  "theme_color": "#07583e",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
